@@ -22,3 +22,4 @@ date,level,group,threshold,direction,z,share_pct,logged_at_utc
 2026-11-11,SETTORI,Finanziari,2.0,giu,-2.15,13.35,2026-11-12T13:01:37+00:00
 2026-11-17,SETTORI,Industriali,1.5,giu,-1.51,10.1,2026-11-18T13:16:34+00:00
 2026-12-07,SETTORI,Salute,1.5,su,1.5,15.22,2026-12-08T15:45:46+00:00
+2026-12-10,SETTORI,Energia,1.5,giu,-1.52,12.12,2026-12-11T21:10:27+00:00
